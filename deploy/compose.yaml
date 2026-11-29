@@ -1,5 +1,8 @@
 # Production stack on the VPS, next to halosyahrul.com. CI copies this file to the
-# deploy dir and runs `docker compose up -d` (see .github/workflows/deploy.yml).
+# deploy dir, then runs `docker compose pull` (with a short-lived GHCR login) and
+# `docker compose up -d`, so the new `latest` is always fetched before restart
+# (see syahrularifuddin/workflows deploy-vps.yml). No `pull_policy: always`: `up`
+# runs after the registry login is removed and would fail on a private package.
 #
 # No public ports here: halosyahrul.com's Caddy owns 80/443 and reaches `vim-web`
 # over the shared `edge` Docker network (https://vim.halosyahrul.com).
