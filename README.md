@@ -1,5 +1,14 @@
 # Modal Dungeon
 
+[![Website](https://img.shields.io/badge/website-vim.halosyahrul.com-2f6f4e?style=flat-square&logo=googlechrome&logoColor=white)](https://vim.halosyahrul.com)
+[![Deploy](https://img.shields.io/github/actions/workflow/status/syahrularifuddin/vim-game/deploy.yml?branch=main&label=deploy&style=flat-square)](https://github.com/syahrularifuddin/vim-game/actions/workflows/deploy.yml)
+[![Version](https://img.shields.io/github/package-json/v/syahrularifuddin/vim-game?style=flat-square)](https://github.com/syahrularifuddin/vim-game/blob/main/package.json)
+[![TypeScript](https://img.shields.io/github/package-json/dependency-version/syahrularifuddin/vim-game/dev/typescript?style=flat-square&logo=typescript&logoColor=white&label=TypeScript&color=3178C6)](https://www.typescriptlang.org)
+[![Vite](https://img.shields.io/github/package-json/dependency-version/syahrularifuddin/vim-game/dev/vite?style=flat-square&logo=vite&logoColor=white&label=Vite&color=646CFF)](https://vite.dev)
+[![CodeMirror](https://img.shields.io/github/package-json/dependency-version/syahrularifuddin/vim-game/codemirror?style=flat-square&label=CodeMirror&color=D30707)](https://codemirror.net)
+[![Vim](https://img.shields.io/badge/Vim-keybindings-019733?style=flat-square&logo=vim&logoColor=white)](https://github.com/replit/codemirror-vim)
+[![Playwright](https://img.shields.io/github/package-json/dependency-version/syahrularifuddin/vim-game/dev/@playwright/test?style=flat-square&logo=playwright&logoColor=white&label=Playwright&color=2EAD33)](https://playwright.dev)
+
 A browser game that teaches Vim through muscle memory. You type real Vim keystrokes into a real Vim emulator ([CodeMirror 6](https://codemirror.net) + [`@replit/codemirror-vim`](https://github.com/replit/codemirror-vim)), beat par keystroke counts, and come back for spaced-repetition reviews until every command sticks.
 
 Live at https://vim.halosyahrul.com.
