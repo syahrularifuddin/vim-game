@@ -51,3 +51,7 @@ Needs repository secrets `VPS_HOST`, `VPS_USER` and `VPS_SSH_KEY`.
 ## Pull requests
 
 CI (`Check`, `Par Tests`) runs on every PR, then an LLM reviewer posts a review and the `AI Review` status. Setup is in [.github/AI_REVIEW.md](.github/AI_REVIEW.md).
+
+## License
+
+MIT. See [LICENSE](LICENSE).
